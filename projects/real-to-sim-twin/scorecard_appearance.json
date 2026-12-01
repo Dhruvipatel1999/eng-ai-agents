@@ -1,0 +1,80 @@
+{
+  "heldout_frames": [
+    "f00019.jpg",
+    "f00039.jpg",
+    "f00059.jpg",
+    "f00078.jpg",
+    "f00098.jpg",
+    "f00119.jpg",
+    "f00138.jpg",
+    "f00159.jpg",
+    "f00179.jpg",
+    "f00198.jpg"
+  ],
+  "heldout_excluded": [],
+  "splat": {
+    "psnr_db": 27.56231397645687,
+    "lpips": 0.047824005410075185
+  },
+  "mesh": {
+    "psnr_db": 14.448924072840958,
+    "lpips": 0.30568438619375227
+  },
+  "mesh_gain_matched": {
+    "psnr_db": 17.991483265685144,
+    "lpips": 0.27952768057584765,
+    "gain_median": 0.6867922861845139
+  },
+  "splat_training": {
+    "frames": [
+      "f00000.jpg",
+      "f00022.jpg",
+      "f00045.jpg",
+      "f00067.jpg",
+      "f00089.jpg",
+      "f00108.jpg",
+      "f00131.jpg",
+      "f00153.jpg",
+      "f00175.jpg",
+      "f00197.jpg"
+    ],
+    "psnr_db": 28.254956652388206,
+    "lpips": 0.04741678852587938
+  },
+  "second_light": {
+    "status": "skipped",
+    "reason": "the reference dataset has no photo under a second lamp, so the comparison is skipped"
+  },
+  "metallic": {
+    "source": "set to 0",
+    "baked_mean": 0.39439648085949464,
+    "reason": "physical.json names no materials, so the object is treated as non-metal"
+  },
+  "renderer": "nvdiffrast 0.4.0 (NVIDIA Source Code License, non-commercial)",
+  "lpips_net": "alex",
+  "refined": {
+    "mesh": {
+      "psnr_db": 18.28773803610821,
+      "lpips": 0.1559917762875557
+    },
+    "mesh_matched": {
+      "psnr_db": 20.24144603865663,
+      "lpips": 0.1464763328433037,
+      "gain_median": 0.8129491873648382
+    },
+    "relit": {
+      "psnr_db": 21.510699127968014,
+      "lpips": 0.12864197716116904,
+      "stage4b_base_color_matched": {
+        "psnr_db": 20.833076758935018,
+        "lpips": 0.1399860166013241
+      },
+      "source": "from stage 4b (stage4b/refine.json): rendered there under the light it fitted to the training frames, not measured again here; compare it with stage4b_base_color_matched, which stage 4b scored with the same renderer"
+    },
+    "second_light": {
+      "status": "skipped",
+      "reason": "the reference dataset has no photo under a second lamp, so the comparison is skipped"
+    },
+    "mesh_uv_sha256": "2484af65575595b9f1a3d992321917e5e39bac4af16d22cd7842e7e242fe6737"
+  }
+}
